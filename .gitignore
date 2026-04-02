@@ -1,0 +1,11 @@
+oauth2.json
+stats_cache.pkl
+player_rankings.csv
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.pdf
+.claude/
+CLAUDE.md
+.DS_Store
